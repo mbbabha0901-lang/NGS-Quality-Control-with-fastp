@@ -22,4 +22,5 @@ Perform quality control and preprocessing of paired-end sequencing data.
 - Bioinformatics
 - NGS quality control
 - FASTQ preprocessing
-
+## Author
+Abhaa
